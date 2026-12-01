@@ -1,0 +1,249 @@
+section,mix,model,quantity,metric,value,unit
+mix,M0_Control,,design,C,338.7271333540923,kg/m3
+mix,M0_Control,,design,FA,0.0,kg/m3
+mix,M0_Control,,design,SL,0.0,kg/m3
+mix,M0_Control,,design,W,161.86585112824557,kg/m3
+mix,M0_Control,,design,S,865.4727609867836,kg/m3
+mix,M0_Control,,design,G,1035.1593810654065,kg/m3
+mix,M0_Control,,design,SP,0.6774542667081846,kg/m3
+mix,M0_Control,,design,binder,338.7271333540923,kg/m3
+mix,M0_Control,,design,wb,0.47786502818785775,-
+mix,M0_Control,,design,fcm28,43.00130979952312,MPa
+mix,M0_Control,,design,fck28,35.00130979952312,MPa
+mix,M0_Control,,design,co2,302.0821094161917,kgCO2e/m3
+mix,M0_Control,,design,cost,63.68103851803847,USD/m3
+mix,M0_Control,,design,volume_residual,0.0,m3
+ec2_50y,M0_Control,Standard EC2,phi,value_at_50y,1.8432090810573651,-
+ec2_history,M0_Control,Standard EC2,phi,value_at_368d,1.4038254282676232,-
+ec2_history,M0_Control,Standard EC2,phi,value_at_3655d,1.7849697042846069,-
+ec2_50y,M0_Control,Standard EC2,eps_cd,value_at_50y,478.47109098472174,ue
+ec2_history,M0_Control,Standard EC2,eps_cd,value_at_368d,366.44839516216194,ue
+ec2_history,M0_Control,Standard EC2,eps_cd,value_at_3655d,466.95782020835134,ue
+ec2_50y,M0_Control,Standard EC2,eps_ca,value_at_50y,62.50327449869248,ue
+ec2_history,M0_Control,Standard EC2,eps_ca,value_at_368d,61.15215416896922,ue
+ec2_history,M0_Control,Standard EC2,eps_ca,value_at_3655d,62.50292418356693,ue
+ec2_50y,M0_Control,Standard EC2,eps_cs,value_at_50y,540.9743654834142,ue
+ec2_history,M0_Control,Standard EC2,eps_cs,value_at_368d,427.60054933113116,ue
+ec2_history,M0_Control,Standard EC2,eps_cs,value_at_3655d,529.4607443919183,ue
+ec2_50y,M0_Control,Modified EC2,phi,value_at_50y,1.8432090810573651,-
+ec2_history,M0_Control,Modified EC2,phi,value_at_368d,1.4038254282676232,-
+ec2_history,M0_Control,Modified EC2,phi,value_at_3655d,1.7849697042846069,-
+ec2_50y,M0_Control,Modified EC2,eps_cd,value_at_50y,478.47109098472174,ue
+ec2_history,M0_Control,Modified EC2,eps_cd,value_at_368d,366.44839516216194,ue
+ec2_history,M0_Control,Modified EC2,eps_cd,value_at_3655d,466.95782020835134,ue
+ec2_50y,M0_Control,Modified EC2,eps_ca,value_at_50y,62.50327449869248,ue
+ec2_history,M0_Control,Modified EC2,eps_ca,value_at_368d,61.15215416896922,ue
+ec2_history,M0_Control,Modified EC2,eps_ca,value_at_3655d,62.50292418356693,ue
+ec2_50y,M0_Control,Modified EC2,eps_cs,value_at_50y,540.9743654834142,ue
+ec2_history,M0_Control,Modified EC2,eps_cs,value_at_368d,427.60054933113116,ue
+ec2_history,M0_Control,Modified EC2,eps_cs,value_at_3655d,529.4607443919183,ue
+monte_carlo_50y,M0_Control,Modified EC2,phi,mean,1.861373736644949,-
+monte_carlo_50y,M0_Control,Modified EC2,phi,std,0.20663518832854777,-
+monte_carlo_50y,M0_Control,Modified EC2,phi,p05,1.5467615467463711,-
+monte_carlo_50y,M0_Control,Modified EC2,phi,p95,2.2186384033280184,-
+monte_carlo_50y,M0_Control,Modified EC2,phi,p025,1.492127540831448,-
+monte_carlo_50y,M0_Control,Modified EC2,phi,p975,2.283726700084562,-
+monte_carlo_50y,M0_Control,Modified EC2,eps_cd,mean,473.2223420607528,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cd,std,60.444230840939824,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cd,p05,365.17320515219075,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cd,p95,561.2597606623183,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cd,p025,330.5062008541588,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cd,p975,571.7794475427715,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_ca,mean,62.05216448162227,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_ca,std,8.756462984767467,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_ca,p05,47.17370349968909,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_ca,p95,76.86907574691863,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_ca,p025,45.11758860546209,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_ca,p975,79.80861870774706,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cs,mean,535.2745065423748,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cs,std,58.24162489576228,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cs,p05,429.7596311463464,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cs,p95,616.9436618187332,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cs,p025,396.20469767581653,ue
+monte_carlo_50y,M0_Control,Modified EC2,eps_cs,p975,626.2472069232113,ue
+mix,M1_LowCO2_FA,,design,C,295.80614497561976,kg/m3
+mix,M1_LowCO2_FA,,design,FA,159.28023190994907,kg/m3
+mix,M1_LowCO2_FA,,design,SL,0.0,kg/m3
+mix,M1_LowCO2_FA,,design,W,160.01729985322817,kg/m3
+mix,M1_LowCO2_FA,,design,S,795.8222633126563,kg/m3
+mix,M1_LowCO2_FA,,design,G,951.8530434043092,kg/m3
+mix,M1_LowCO2_FA,,design,SP,0.9101727537711377,kg/m3
+mix,M1_LowCO2_FA,,design,binder,455.0863768855688,kg/m3
+mix,M1_LowCO2_FA,,design,wb,0.35161962207773234,-
+mix,M1_LowCO2_FA,,design,fcm28,43.00025980520537,MPa
+mix,M1_LowCO2_FA,,design,fck28,35.00025980520537,MPa
+mix,M1_LowCO2_FA,,design,co2,268.02839062790656,kgCO2e/m3
+mix,M1_LowCO2_FA,,design,cost,63.744040547622845,USD/m3
+mix,M1_LowCO2_FA,,design,volume_residual,1.1102230246251565e-16,m3
+ec2_50y,M1_LowCO2_FA,Standard EC2,phi,value_at_50y,1.843252223556524,-
+ec2_history,M1_LowCO2_FA,Standard EC2,phi,value_at_368d,1.4038570089833602,-
+ec2_history,M1_LowCO2_FA,Standard EC2,phi,value_at_3655d,1.785011207263099,-
+ec2_50y,M1_LowCO2_FA,Standard EC2,eps_cd,value_at_50y,478.47661732783035,ue
+ec2_history,M1_LowCO2_FA,Standard EC2,eps_cd,value_at_368d,366.4526276426638,ue
+ec2_history,M1_LowCO2_FA,Standard EC2,eps_cd,value_at_3655d,466.9632135731342,ue
+ec2_50y,M1_LowCO2_FA,Standard EC2,eps_ca,value_at_50y,62.50064951289809,ue
+ec2_history,M1_LowCO2_FA,Standard EC2,eps_ca,value_at_368d,61.149585926948674,ue
+ec2_history,M1_LowCO2_FA,Standard EC2,eps_ca,value_at_3655d,62.50029921248494,ue
+ec2_50y,M1_LowCO2_FA,Standard EC2,eps_cs,value_at_50y,540.9772668407285,ue
+ec2_history,M1_LowCO2_FA,Standard EC2,eps_cs,value_at_368d,427.60221356961245,ue
+ec2_history,M1_LowCO2_FA,Standard EC2,eps_cs,value_at_3655d,529.4635127856192,ue
+ec2_50y,M1_LowCO2_FA,Modified EC2,phi,value_at_50y,1.7812158356818253,-
+ec2_history,M1_LowCO2_FA,Modified EC2,phi,value_at_368d,1.356608880476092,-
+ec2_history,M1_LowCO2_FA,Modified EC2,phi,value_at_3655d,1.7249349755899341,-
+ec2_50y,M1_LowCO2_FA,Modified EC2,eps_cd,value_at_50y,396.4447532482427,ue
+ec2_history,M1_LowCO2_FA,Modified EC2,eps_cd,value_at_368d,303.62658546264555,ue
+ec2_history,M1_LowCO2_FA,Modified EC2,eps_cd,value_at_3655d,386.90525153535003,ue
+ec2_50y,M1_LowCO2_FA,Modified EC2,eps_ca,value_at_50y,64.68817224584953,ue
+ec2_history,M1_LowCO2_FA,Modified EC2,eps_ca,value_at_368d,63.289821434391875,ue
+ec2_history,M1_LowCO2_FA,Modified EC2,eps_ca,value_at_3655d,64.68780968492192,ue
+ec2_50y,M1_LowCO2_FA,Modified EC2,eps_cs,value_at_50y,461.1329254940922,ue
+ec2_history,M1_LowCO2_FA,Modified EC2,eps_cs,value_at_368d,366.9164068970374,ue
+ec2_history,M1_LowCO2_FA,Modified EC2,eps_cs,value_at_3655d,451.5930612202719,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,phi,mean,1.7987699103322912,-
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,phi,std,0.1996885574999339,-
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,phi,p05,1.4947348562240204,-
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,phi,p95,2.1440261351042103,-
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,phi,p025,1.4419356655777957,-
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,phi,p975,2.2069223597457897,-
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cd,mean,392.18569591651533,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cd,std,50.4081191768843,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cd,p05,301.80196008550763,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cd,p95,465.97587201534907,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cd,p025,274.1125778826966,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cd,p975,475.67781666201734,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_ca,mean,64.22127337818182,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_ca,std,9.062939189234328,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_ca,p05,48.82206626188103,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_ca,p95,79.5567765377636,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_ca,p025,46.69398734635608,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_ca,p975,82.59920350222102,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cs,mean,456.40696929469766,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cs,std,48.12411325907575,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cs,p05,368.91780079387775,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cs,p95,523.3750105657604,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cs,p025,341.9751658889207,ue
+monte_carlo_50y,M1_LowCO2_FA,Modified EC2,eps_cs,p975,531.3612685787215,ue
+mix,M2_LowCO2_GGBFS,,design,C,186.01639707537566,kg/m3
+mix,M2_LowCO2_GGBFS,,design,FA,0.0,kg/m3
+mix,M2_LowCO2_GGBFS,,design,SL,186.01639707537566,kg/m3
+mix,M2_LowCO2_GGBFS,,design,W,160.00146999903885,kg/m3
+mix,M2_LowCO2_GGBFS,,design,S,848.577224730878,kg/m3
+mix,M2_LowCO2_GGBFS,,design,G,1014.9512663311075,kg/m3
+mix,M2_LowCO2_GGBFS,,design,SP,0.7440655883015027,kg/m3
+mix,M2_LowCO2_GGBFS,,design,binder,372.03279415075133,kg/m3
+mix,M2_LowCO2_GGBFS,,design,wb,0.43007356478957254,-
+mix,M2_LowCO2_GGBFS,,design,fcm28,43.0019615002135,MPa
+mix,M2_LowCO2_GGBFS,,design,fck28,35.0019615002135,MPa
+mix,M2_LowCO2_GGBFS,,design,co2,183.71173504141615,kgCO2e/m3
+mix,M2_LowCO2_GGBFS,,design,cost,59.534516897914436,USD/m3
+mix,M2_LowCO2_GGBFS,,design,volume_residual,0.0,m3
+ec2_50y,M2_LowCO2_GGBFS,Standard EC2,phi,value_at_50y,1.8431823048734017,-
+ec2_history,M2_LowCO2_GGBFS,Standard EC2,phi,value_at_368d,1.4038058278304608,-
+ec2_history,M2_LowCO2_GGBFS,Standard EC2,phi,value_at_3655d,1.784943945656822,-
+ec2_50y,M2_LowCO2_GGBFS,Standard EC2,eps_cd,value_at_50y,478.4676609776726,ue
+ec2_history,M2_LowCO2_GGBFS,Standard EC2,eps_cd,value_at_368d,366.44576821018467,ue
+ec2_history,M2_LowCO2_GGBFS,Standard EC2,eps_cd,value_at_3655d,466.95447273627803,ue
+ec2_50y,M2_LowCO2_GGBFS,Standard EC2,eps_ca,value_at_50y,62.504903750418414,ue
+ec2_history,M2_LowCO2_GGBFS,Standard EC2,eps_ca,value_at_368d,61.153748201498296,ue
+ec2_history,M2_LowCO2_GGBFS,Standard EC2,eps_ca,value_at_3655d,62.50455342616133,ue
+ec2_50y,M2_LowCO2_GGBFS,Standard EC2,eps_cs,value_at_50y,540.972564728091,ue
+ec2_history,M2_LowCO2_GGBFS,Standard EC2,eps_cs,value_at_368d,427.59951641168294,ue
+ec2_history,M2_LowCO2_GGBFS,Standard EC2,eps_cs,value_at_3655d,529.4590261624394,ue
+ec2_50y,M2_LowCO2_GGBFS,Modified EC2,phi,value_at_50y,1.9766088037124223,-
+ec2_history,M2_LowCO2_GGBFS,Modified EC2,phi,value_at_368d,1.505426213487373,-
+ec2_history,M2_LowCO2_GGBFS,Modified EC2,phi,value_at_3655d,1.9141546160626746,-
+ec2_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cd,value_at_50y,404.6483628622139,ue
+ec2_history,M2_LowCO2_GGBFS,Modified EC2,eps_cd,value_at_368d,309.90951380297565,ue
+ec2_history,M2_LowCO2_GGBFS,Modified EC2,eps_cd,value_at_3655d,394.9114607616929,ue
+ec2_50y,M2_LowCO2_GGBFS,Modified EC2,eps_ca,value_at_50y,81.25637487554395,ue
+ec2_history,M2_LowCO2_GGBFS,Modified EC2,eps_ca,value_at_368d,79.49987266194779,ue
+ec2_history,M2_LowCO2_GGBFS,Modified EC2,eps_ca,value_at_3655d,81.25591945400974,ue
+ec2_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cs,value_at_50y,485.90473773775784,ue
+ec2_history,M2_LowCO2_GGBFS,Modified EC2,eps_cs,value_at_368d,389.40938646492344,ue
+ec2_history,M2_LowCO2_GGBFS,Modified EC2,eps_cs,value_at_3655d,476.1673802157027,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,phi,mean,1.996087855559468,-
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,phi,std,0.221587924051777,-
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,phi,p05,1.6587090145965968,-
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,phi,p95,2.3792038573043346,-
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,phi,p025,1.6001228126191436,-
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,phi,p975,2.449004852389784,-
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cd,mean,400.3078171460157,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cd,std,51.475633762547005,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cd,p05,307.99121244901846,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cd,p95,475.66279190450285,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cd,p025,279.8042116396634,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cd,p975,485.5408218601043,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_ca,mean,80.66993185335248,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_ca,std,11.38340188019771,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_ca,p05,61.32793257683953,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_ca,p95,99.93191649823795,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_ca,p025,58.65498321434445,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_ca,p975,103.75332234731493,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cs,mean,480.97774899936826,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cs,std,48.82542777718919,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cs,p05,391.32266432542235,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cs,p95,548.8364646031438,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cs,p025,365.7285797926375,ue
+monte_carlo_50y,M2_LowCO2_GGBFS,Modified EC2,eps_cs,p975,557.549538710933,ue
+mix,M3_Hybrid_Green,,design,C,190.88508292463942,kg/m3
+mix,M3_Hybrid_Green,,design,FA,84.83781463317307,kg/m3
+mix,M3_Hybrid_Green,,design,SL,148.46617560805285,kg/m3
+mix,M3_Hybrid_Green,,design,W,160.00724284354732,kg/m3
+mix,M3_Hybrid_Green,,design,S,815.3466657433926,kg/m3
+mix,M3_Hybrid_Green,,design,G,975.2054459834835,kg/m3
+mix,M3_Hybrid_Green,,design,SP,0.8483781463317307,kg/m3
+mix,M3_Hybrid_Green,,design,binder,424.18907316586535,kg/m3
+mix,M3_Hybrid_Green,,design,wb,0.3772073656903974,-
+mix,M3_Hybrid_Green,,design,fcm28,43.00419885356599,MPa
+mix,M3_Hybrid_Green,,design,fck28,35.00419885356599,MPa
+mix,M3_Hybrid_Green,,design,co2,186.79827137415506,kgCO2e/m3
+mix,M3_Hybrid_Green,,design,cost,60.06763538137466,USD/m3
+mix,M3_Hybrid_Green,,design,volume_residual,0.0,m3
+ec2_50y,M3_Hybrid_Green,Standard EC2,phi,value_at_50y,1.8430903859815075,-
+ec2_history,M3_Hybrid_Green,Standard EC2,phi,value_at_368d,1.4037385421663469,-
+ec2_history,M3_Hybrid_Green,Standard EC2,phi,value_at_3655d,1.7848555198671456,-
+ec2_50y,M3_Hybrid_Green,Standard EC2,eps_cd,value_at_50y,478.45588560909556,ue
+ec2_history,M3_Hybrid_Green,Standard EC2,eps_cd,value_at_368d,366.436749765813,ue
+ec2_history,M3_Hybrid_Green,Standard EC2,eps_cd,value_at_3655d,466.94298071398765,ue
+ec2_50y,M3_Hybrid_Green,Standard EC2,eps_ca,value_at_50y,62.51049713379963,ue
+ec2_history,M3_Hybrid_Green,Standard EC2,eps_ca,value_at_368d,61.15922067387031,ue
+ec2_history,M3_Hybrid_Green,Standard EC2,eps_ca,value_at_3655d,62.51014677819304,ue
+ec2_50y,M3_Hybrid_Green,Standard EC2,eps_cs,value_at_50y,540.9663827428952,ue
+ec2_history,M3_Hybrid_Green,Standard EC2,eps_cs,value_at_368d,427.5959704396833,ue
+ec2_history,M3_Hybrid_Green,Standard EC2,eps_cs,value_at_3655d,529.4531274921807,ue
+ec2_50y,M3_Hybrid_Green,Modified EC2,phi,value_at_50y,1.90113293086529,-
+ec2_history,M3_Hybrid_Green,Modified EC2,phi,value_at_368d,1.4479450325037138,-
+ec2_history,M3_Hybrid_Green,Modified EC2,phi,value_at_3655d,1.8410641341656713,-
+ec2_50y,M3_Hybrid_Green,Modified EC2,eps_cd,value_at_50y,379.0954580510778,ue
+ec2_history,M3_Hybrid_Green,Modified EC2,eps_cd,value_at_368d,290.3392176321015,ue
+ec2_history,M3_Hybrid_Green,Modified EC2,eps_cd,value_at_3655d,369.9734259348812,ue
+ec2_50y,M3_Hybrid_Green,Modified EC2,eps_ca,value_at_50y,76.88791147457354,ue
+ec2_history,M3_Hybrid_Green,Modified EC2,eps_ca,value_at_368d,75.22584142886048,ue
+ec2_history,M3_Hybrid_Green,Modified EC2,eps_ca,value_at_3655d,76.88748053717744,ue
+ec2_50y,M3_Hybrid_Green,Modified EC2,eps_cs,value_at_50y,455.98336952565137,ue
+ec2_history,M3_Hybrid_Green,Modified EC2,eps_cs,value_at_368d,365.56505906096197,ue
+ec2_history,M3_Hybrid_Green,Modified EC2,eps_cs,value_at_3655d,446.8609064720587,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,phi,mean,1.9198673731261349,-
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,phi,std,0.21311942396729608,-
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,phi,p05,1.5953810018535473,-
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,phi,p95,2.288337089203348,-
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,phi,p025,1.5390380441064033,-
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,phi,p975,2.3554794433381274,-
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cd,mean,375.05088669072114,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cd,std,48.305740497878894,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cd,p05,288.3600802658523,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cd,p95,445.98054100420984,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cd,p025,262.19876187731103,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cd,p975,454.93640996254805,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_ca,mean,76.33304615357721,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_ca,std,10.770449471263987,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_ca,p05,58.032539145799376,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_ca,p95,94.55784700989172,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_ca,p025,55.50351782590017,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_ca,p975,98.17348485171067,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cs,mean,451.3839328442987,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cs,std,45.76090095340293,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cs,p05,367.42220067463114,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cs,p95,514.7409910714457,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cs,p025,343.3594369862081,ue
+monte_carlo_50y,M3_Hybrid_Green,Modified EC2,eps_cs,p975,523.1071814278225,ue

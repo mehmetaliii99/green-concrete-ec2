@@ -1,0 +1,50 @@
+% Requires \usepackage{booktabs}
+\begin{table}[htbp]
+\centering
+\caption{Optimised mix proportions (kg/m$^3$) for $f_{ck}\geq 35$ MPa.}
+\label{tab:mixes}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Mix & C & FA & GGBFS & W & Sand & CA & SP & w/b & $f_{cm}$ (MPa) & CO$_2$ (kg/m$^3$) & Cost (USD/m$^3$) \\
+\midrule
+M0\_Control & 338.7 & 0.0 & 0.0 & 161.9 & 865.5 & 1035.2 & 0.68 & 0.478 & 43.0 & 302.1 & 63.68 \\
+M1\_LowCO2\_FA & 295.8 & 159.3 & 0.0 & 160.0 & 795.8 & 951.9 & 0.91 & 0.352 & 43.0 & 268.0 & 63.74 \\
+M2\_LowCO2\_GGBFS & 186.0 & 0.0 & 186.0 & 160.0 & 848.6 & 1015.0 & 0.74 & 0.430 & 43.0 & 183.7 & 59.53 \\
+M3\_Hybrid\_Green & 190.9 & 84.8 & 148.5 & 160.0 & 815.3 & 975.2 & 0.85 & 0.377 & 43.0 & 186.8 & 60.07 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Fifty-year ($t=18\,250$ d) EC2 predictions, standard (Std) vs.\ modified (Mod) model; RH = 60 \%, $h_0$ = 200 mm, $t_0$ = 28 d, $t_s$ = 7 d. Strains in $\mu\varepsilon$.}
+\label{tab:ec2_50y}
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Mix & $\varphi$ Std & $\varphi$ Mod & $\varepsilon_{cd}$ Std & $\varepsilon_{cd}$ Mod & $\varepsilon_{ca}$ Std & $\varepsilon_{ca}$ Mod & $\varepsilon_{cs}$ Std & $\varepsilon_{cs}$ Mod \\
+\midrule
+M0\_Control & 1.84 & 1.84 & 478 & 478 & 63 & 63 & 541 & 541 \\
+M1\_LowCO2\_FA & 1.84 & 1.78 & 478 & 396 & 63 & 65 & 541 & 461 \\
+M2\_LowCO2\_GGBFS & 1.84 & 1.98 & 478 & 405 & 63 & 81 & 541 & 486 \\
+M3\_Hybrid\_Green & 1.84 & 1.90 & 478 & 379 & 63 & 77 & 541 & 456 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Monte Carlo results at 50 years (N = 1000): mean $\pm$ SD [5th, 95th percentile] (modified EC2).}
+\label{tab:mc}
+\begin{tabular}{lrrrr}
+\toprule
+Mix & $\varphi$ (-) & $\varepsilon_{ca}$ ($\mu\varepsilon$) & $\varepsilon_{cd}$ ($\mu\varepsilon$) & $\varepsilon_{cs}$ ($\mu\varepsilon$) \\
+\midrule
+M0\_Control & 1.86 $\pm$ 0.21 [1.55, 2.22] & 62 $\pm$ 9 [47, 77] & 473 $\pm$ 60 [365, 561] & 535 $\pm$ 58 [430, 617] \\
+M1\_LowCO2\_FA & 1.80 $\pm$ 0.20 [1.49, 2.14] & 64 $\pm$ 9 [49, 80] & 392 $\pm$ 50 [302, 466] & 456 $\pm$ 48 [369, 523] \\
+M2\_LowCO2\_GGBFS & 2.00 $\pm$ 0.22 [1.66, 2.38] & 81 $\pm$ 11 [61, 100] & 400 $\pm$ 51 [308, 476] & 481 $\pm$ 49 [391, 549] \\
+M3\_Hybrid\_Green & 1.92 $\pm$ 0.21 [1.60, 2.29] & 76 $\pm$ 11 [58, 95] & 375 $\pm$ 48 [288, 446] & 451 $\pm$ 46 [367, 515] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% Validation table omitted: no measured data in real_exp_data.csv

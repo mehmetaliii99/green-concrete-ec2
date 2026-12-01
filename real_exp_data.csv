@@ -1,0 +1,9 @@
+# MEASURED data only. One row per measured point. Lines starting with '#' are ignored.
+# quantity: creep (creep coefficient phi, -) | shrinkage (total shrinkage, microstrain)
+# dt_days : days under load (creep) or since start of drying (shrinkage)
+# fcm: mean 28-d cylinder strength [MPa]; fa_frac / sl_frac: mass fraction of binder (0-1)
+# rh [%], h0 = 2Ac/u [mm], t0 loading age [d], ts start of drying [d]
+# source: citation or DOI of the record (mandatory). Do not enter simulated or estimated values.
+# Example row format (NOT data, remove the leading '#'):
+# MixA,creep,90,1.05,45.2,0.30,0.00,60,150,28,7,Author et al. (Year) DOI:xx
+mix,quantity,dt_days,observed,fcm,fa_frac,sl_frac,rh,h0,t0,ts,source
